@@ -1,0 +1,12 @@
+path: C:/Users/gokul/OneDrive/Desktop/Final Year Project/dataset
+train: images/train
+val: images/val
+
+names:
+  0: coffee
+  1: oil
+  2: mud
+  3: sauce
+  4: ink
+  5: turmeric
+  6: paint

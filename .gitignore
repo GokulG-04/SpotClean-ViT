@@ -1,0 +1,286 @@
+# =============================================================================
+# SpotClean-ViT - Final Year Project
+# Git Ignore Configuration
+# =============================================================================
+
+
+# =============================================================================
+# 1. PYTHON VIRTUAL ENVIRONMENTS
+# =============================================================================
+
+backend/.venv/
+backend/venv/
+backend/env/
+
+.venv/
+venv/
+env/
+ENV/
+
+
+# =============================================================================
+# 2. PYTHON CACHE & COMPILED FILES
+# =============================================================================
+
+__pycache__/
+**/__pycache__/
+
+*.py[cod]
+*.pyo
+*.pyd
+*$py.class
+
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+
+# =============================================================================
+# 3. PYTHON BUILD / PACKAGING ARTIFACTS
+# =============================================================================
+
+*.egg
+*.egg-info/
+.eggs/
+
+develop-eggs/
+sdist/
+wheels/
+
+.installed.cfg
+
+
+# =============================================================================
+# 4. ENVIRONMENT VARIABLES & SECRETS
+# =============================================================================
+
+.env
+.env.local
+.env.*.local
+.env.*
+
+# Allow example environment files
+!.env.example
+
+secrets/
+*.key
+*.pem
+*.pfx
+
+
+# =============================================================================
+# 5. FRONTEND DEPENDENCIES
+# =============================================================================
+
+node_modules/
+frontend/node_modules/
+
+
+# =============================================================================
+# 6. FRONTEND BUILD OUTPUT
+# =============================================================================
+
+dist/
+build/
+
+frontend/dist/
+frontend/build/
+
+.next/
+out/
+
+
+# =============================================================================
+# 7. IDE & EDITOR FILES
+# =============================================================================
+
+.vscode/
+.idea/
+
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*.iml
+
+.project
+.pydevproject
+.settings/
+
+
+# =============================================================================
+# 8. LOCAL DATABASES
+# =============================================================================
+
+*.db
+*.sqlite
+*.sqlite3
+*.dbf
+
+backend/stain_detection.db
+
+
+# =============================================================================
+# 9. RUNTIME / GENERATED FILES
+# =============================================================================
+
+backend/uploads/
+backend/results/
+
+uploads/
+results/
+
+logs/
+*.log
+
+.coverage
+htmlcov/
+
+
+# =============================================================================
+# 10. YOLO MODEL WEIGHTS
+# =============================================================================
+# Large trained model files should remain local.
+# They can be added later using Git LFS or another model-storage solution.
+
+*.pt
+*.onnx
+*.pth
+*.h5
+
+backend/models/*.pt
+backend/models/*.onnx
+backend/models/*.pth
+backend/models/*.h5
+
+# YOLO training/model artifact directories
+backend/models/stain_detection_v1*/
+backend/models/*/weights/
+
+# Keep the model directory structure
+!backend/models/.gitkeep
+
+
+# =============================================================================
+# 11. YOLO TRAINING ARTIFACTS
+# =============================================================================
+
+runs/
+wandb/
+
+training/runs/
+training/results/
+
+training/__pycache__/
+
+training/*.pt
+training/*.onnx
+training/*.pth
+
+
+# =============================================================================
+# 12. YOLO DATASET
+# =============================================================================
+# Dataset images and labels are intentionally kept outside Git.
+# Only the dataset configuration is tracked.
+
+dataset/images/
+dataset/labels/
+
+dataset/train/
+dataset/val/
+dataset/test/
+
+# Keep dataset configuration
+!dataset/data.yaml
+
+
+# =============================================================================
+# 13. ROOT TEST / DEMO IMAGES
+# =============================================================================
+
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+*.bmp
+
+
+# =============================================================================
+# 14. RESEARCH / REFERENCE DOCUMENTS
+# =============================================================================
+
+*.pdf
+
+
+# =============================================================================
+# 15. OPERATING SYSTEM FILES
+# =============================================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+
+# =============================================================================
+# 16. TEMPORARY FILES
+# =============================================================================
+
+*.tmp
+*.temp
+*.bak
+*.cache
+
+.tmp/
+tmp/
+temp/
+
+
+# =============================================================================
+# 17. LOCK FILES
+# =============================================================================
+# package-lock.json is intentionally NOT ignored.
+# It MUST be committed because it locks frontend dependencies.
+#
+# Do NOT add:
+# *.lock
+# package-lock.json
+
+
+# =============================================================================
+# 18. IMPORTANT PROJECT FILES
+# =============================================================================
+#
+# These files/folders should remain tracked:
+#
+# Backend:
+#   backend/app/
+#   backend/requirements.txt
+#
+# Frontend:
+#   frontend/src/
+#   frontend/index.html
+#   frontend/package.json
+#   frontend/package-lock.json
+#   frontend/vite.config.*
+#   frontend/tailwind.config.*
+#   frontend/postcss.config.*
+#
+# Training:
+#   training/train.py
+#   training/validate.py
+#
+# Dataset:
+#   dataset/data.yaml
+#
+# Documentation:
+#   README.md
+#   .env.example
+#   .gitignore
+#
+# =============================================================================
+
+
+# END OF SPOTCLEAN-VIT .gitignore
